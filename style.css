@@ -94,7 +94,6 @@ footer{background:var(--ink); color:var(--paper); padding:40px 0;}
 footer a{color:var(--gold-soft);}
 footer .container{display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:.85rem;}
 
-.draft-banner{background:var(--gold-soft); color:#4A3813; font-family:'IBM Plex Mono',monospace; font-size:.82rem; text-align:center; padding:8px 12px;}
 
 @media(max-width:640px){
   .hero{padding:48px 0 36px;}
